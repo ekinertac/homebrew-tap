@@ -5,8 +5,8 @@
 class Qwok < Formula
   desc "Run your local dev apps by name (pm2-style, over portless)"
   homepage "https://github.com/ekinertac/qwok"
-  url "https://github.com/ekinertac/qwok/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "dfeb58301b4a87e9ee3ae92f158ba7cf4083ee39a1688a7389cb859162c3aab0"
+  url "https://github.com/ekinertac/qwok/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "74d5f68cc90891ea86079a2bec48eb951db7251bed1467024bec85486d3d67b5"
   license "MIT"
 
   depends_on "go" => :build

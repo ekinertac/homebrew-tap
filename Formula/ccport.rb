@@ -14,7 +14,7 @@ class Ccport < Formula
   end
 
   test do
-    assert_match "ccport 0.1.0", shell_output("#{bin}/ccport --version")
+    assert_match "ccport #{version}", shell_output("#{bin}/ccport --version")
     assert_match "usage", shell_output("#{bin}/ccport --help")
   end
 end

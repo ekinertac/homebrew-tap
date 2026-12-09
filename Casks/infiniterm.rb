@@ -11,8 +11,8 @@
 # `ift`, the command line side, ships inside the bundle and is linked onto
 # the PATH here; `ift install` does the same by hand for DMG installs.
 cask "infiniterm" do
-  version "0.6.21,1884"
-  sha256 "818be7f4ff4df0233e338a9dbcc0355acd63f54cd959a7b4cedcfe174503c091"
+  version "0.6.22,1901"
+  sha256 "51fe345e65292101bb8f108fff4b23d7a2d9f3a718e9645d5827fa63bf79503c"
 
   url "https://github.com/ekinertac/infiniterm/releases/download/v#{version.csv.first}/infiniterm-#{version.csv.first}-#{version.csv.second}-arm64.dmg"
   name "infiniterm"
